@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>1TB of Humanity • Library</title>
+<style>
+*{box-sizing:border-box}body{max-width:860px;margin:auto;padding:6vh 5vw;background:#faf8f1;color:#182f2c;font:17px/1.5 system-ui}
+header{border-top:5px solid;padding:1rem 0}small{font:600 .8rem monospace;letter-spacing:.13em}
+h1{font:normal clamp(40px,7vw,72px)/1 Georgia;margin:1.6rem 0}a{color:#116258}
+summary{cursor:pointer;font-weight:600;padding:1rem 0}details{border-top:1px solid #b5c3b9}
+ul{overflow-wrap:anywhere;font:14px/1.9 monospace}input{width:100%;padding:.9rem;font:inherit;border:1px solid;border-radius:4px;background:white;margin:1rem 0}
+</style>
+<header><small>1TB OF HUMANITY / OFFLINE INDEX</small>
+<h1>Your library</h1>
+<p>Open <b>Light chat.command</b> in Finder to ask a question. Open a <b>.zim</b> file in Kiwix to check an answer. The <a href="READ ME FIRST.txt">offline guide</a> explains each installed shortcut and how to fix common problems.</p>
+<p>Search filenames below. Open large files from Finder with the appropriate app.</p>
+<input type="search" aria-label="Filter filenames" placeholder="Find a file, country or model…"></header>
+<!--FILES-->
+<p><a href="library.json">Sources</a> &nbsp; / &nbsp; <a href="SHA256SUMS">Checksums</a></p>
+<script>
+document.querySelector('input').oninput=e=>{
+ const q=e.target.value.trim().toLowerCase()
+ for(const group of document.querySelectorAll('details')){
+  let hits=0
+  for(const row of group.querySelectorAll('li')){
+   row.hidden=!row.textContent.toLowerCase().includes(q)
+   if(!row.hidden)hits++
+  }
+  group.hidden=!hits
+  group.open=!!q&&!!hits
+ }
+}
+</script></html>

@@ -1,0 +1,34 @@
+
+COMPLETE  /  Extra tools
+
+Open Offline extras.command in Finder and type a number.
+
+1  Translate short sentences between English (en), German (de), Spanish
+   (es), French (fr) and Italian (it). Other pairs go through English.
+2  Read a page of printed text. Pick a clear local photo or PNG and a
+   destination folder. Check names and numbers against the original.
+3  Describe a picture in English. SDXL Turbo makes a 512 by 512 PNG.
+   Close other apps first. This tool uses Apple graphics and may need
+   more memory than your computer has.
+4  Pick a map and drag to move. Use + or - to zoom. Coordinates are
+   decimal latitude, longitude. Maps are snapshots for browsing.
+   Map data © OpenStreetMap contributors, ODbL. Viewer uses Mapsforge.
+5  Search Project Gutenberg by author, title or number. Choose YES the
+   first time for full texts. Leave 17 GB free and allow several hours.
+   If interrupted, start again with the same option. Return skips the
+   index and lets you search the catalog. Some entries lack plain text.
+6  Open the folder of programming manuals. Open the .zim files in Kiwix.
+7  Check downloaded files. Keep the drive connected until the check ends.
+8  Prepare this Mac for translation, OCR and pictures. Use the saved
+   Python 3.12 installer in Extras/Recovery if needed. Allow 3 GB on
+   your Mac for the offline packages. Run setup again on each new Mac.
+
+Transcribe audio.command converts a local recording to text and subtitles.
+Start with Quick. Detailed uses the larger model and takes more time.
+Read text aloud.command speaks a plain text file or saves audio using
+a voice already installed on this Mac. Choose local output folders to
+avoid cloud sync. Keep personal work separate from the shared library.
+
+Windows and Ubuntu llama.cpp packages in Tools are for manual setup.
+The Finder shortcuts require Apple Silicon. Keep the original ZIP and
+test everything you need with Wi-Fi off while you can still get help.

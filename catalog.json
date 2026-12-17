@@ -1769,5 +1769,803 @@
     "url": "https://huggingface.co/Amazon-FMR/Ergo-dspark/resolve/dd6ea892381880c614a3b6167efb37ebd6dc781f/model.safetensors",
     "bytes": 6476228114,
     "sha256": "810d1b73e35a941ed39f85b8531ece1ba4e3dc279b6c1328a52e760e87efae84"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/python-3.12.10-macos11.pkg",
+    "url": "https://www.python.org/ftp/python/3.12.10/python-3.12.10-macos11.pkg",
+    "bytes": 45720356,
+    "sha256": "8373e58da4ea146b3eb1c1f9834f19a319440b6b679b06050b1f9ee3237aa8e4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/en-fr.argosmodel",
+    "url": "https://argos-net.com/v1/translate-en_fr-1_9.argosmodel",
+    "bytes": 65472327,
+    "sha256": "3a65ed83364f4e7b06e30f9dd823db1934899ed3ce839e63f46dc7b09dc797b4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/en-de.argosmodel",
+    "url": "https://argos-net.com/v1/translate-en_de-1_3.argosmodel",
+    "bytes": 150508297,
+    "sha256": "6cd847f0c06c9c66013e6b0932e07fd54a6d90894659c02bf6c5247b72fb25b1"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/en-it.argosmodel",
+    "url": "https://argos-net.com/v1/translate-en_it-1_0.argosmodel",
+    "bytes": 87660780,
+    "sha256": "dde2180001a47904ecbbd688a41e35db8a040e4fd5b52e4f29b4bb499516ab32"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/en-es.argosmodel",
+    "url": "https://argos-net.com/v1/translate-en_es-1_0.argosmodel",
+    "bytes": 87503191,
+    "sha256": "d698d0ef87ad70d5d184b7fa6965905bf4368f09a2bb9ffb165a79bac96af0c4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/fr-en.argosmodel",
+    "url": "https://argos-net.com/v1/translate-fr_en-1_9.argosmodel",
+    "bytes": 66585033,
+    "sha256": "3b3052fee6bb1e8e8e632a26a723eb2a2c7710dfe73ba61ffd9b83e85d4f14c1"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/de-en.argosmodel",
+    "url": "https://argos-net.com/v1/translate-de_en-1_3.argosmodel",
+    "bytes": 150512831,
+    "sha256": "becc2b0011f8249fcb89be9ecb75ba0d876b1fab93c28ee6ff0420936897d637"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/it-en.argosmodel",
+    "url": "https://argos-net.com/v1/translate-it_en-1_0.argosmodel",
+    "bytes": 87190224,
+    "sha256": "d2dd23b8b702f612b8127f07c7a0391f5f2a8b93344e6ddc9dd93c81824e85cb"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Languages/es-en.argosmodel",
+    "url": "https://argos-net.com/v1/translate-es_en-1_9.argosmodel",
+    "bytes": 285208831,
+    "sha256": "c54df2b62fceaf54a3ce5d97db6bf56efd7940063329f6778f4212d2acb370d4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/scheduler/scheduler_config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/scheduler/scheduler_config.json",
+    "bytes": 459,
+    "sha256": "13847eb34084bc56e9f8b10f84d2c650cf8cb00016b2530429af0b894d4e1aa2"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer_2/special_tokens_map.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer_2/special_tokens_map.json",
+    "bytes": 460,
+    "sha256": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/text_encoder/config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/text_encoder/config.json",
+    "bytes": 565,
+    "sha256": "f73737aca344421ae12c5302aad65570218d4911872ac2e656d685a23bee270a"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/text_encoder_2/config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/text_encoder_2/config.json",
+    "bytes": 575,
+    "sha256": "d798a4e0dea19feb3e4f17d311e02507055ce3ee81d015a43123517433f2a7ef"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer/special_tokens_map.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer/special_tokens_map.json",
+    "bytes": 586,
+    "sha256": "6a757fc443f84ad1def3b893aac3858178f2a1513e3cf97b35ff131b5d88edd5"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/vae/config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/vae/config.json",
+    "bytes": 607,
+    "sha256": "85a181424a5fd0cc292e44e467be66a5263976eee1baf36d208133f9d49d4269"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/model_index.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/model_index.json",
+    "bytes": 685,
+    "sha256": "c3c2f99e3e94b5940bb072f7cf66858ab05d115dc5899b3cb36a7781e91769e0"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer/tokenizer_config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer/tokenizer_config.json",
+    "bytes": 704,
+    "sha256": "7eb36a76a02551ce8583dbee08d062e672997a5fe1db82ebc642d88c7e79cc96"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer_2/tokenizer_config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer_2/tokenizer_config.json",
+    "bytes": 855,
+    "sha256": "516314ccab66918d7cb647480ac27abd3520d14e1e5825aac99f50c851c16071"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/unet/config.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/unet/config.json",
+    "bytes": 1776,
+    "sha256": "6ae877bd8daca6088f44c6251e07d7e252da53ace0d5895a0c6cbcbd5c132cb4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/README.md",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/README.md",
+    "bytes": 5883,
+    "sha256": "98dabafc7a0c2981bac309d83ae7012e3f2fe276947ba1cdc5f3ebfc977f8d8b"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/LICENSE.md",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/LICENSE.md",
+    "bytes": 11852,
+    "sha256": "d6f6b1a4dce5c852bd6d7d9482d002baf0ccdb71e662250b73be9eec8764ee8d"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer/merges.txt",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer/merges.txt",
+    "bytes": 524619,
+    "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer_2/merges.txt",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer_2/merges.txt",
+    "bytes": 524619,
+    "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer/vocab.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer/vocab.json",
+    "bytes": 1059962,
+    "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/tokenizer_2/vocab.json",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/tokenizer_2/vocab.json",
+    "bytes": 1059962,
+    "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/vae/diffusion_pytorch_model.fp16.safetensors",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/vae/diffusion_pytorch_model.fp16.safetensors",
+    "bytes": 167335342,
+    "sha256": "02ee4bd18e5d16e7fe5fc5b85b4aefa2cba6db28897f674226c9d6ddd2f34f06"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/text_encoder/model.fp16.safetensors",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/text_encoder/model.fp16.safetensors",
+    "bytes": 246144152,
+    "sha256": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/text_encoder_2/model.fp16.safetensors",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/text_encoder_2/model.fp16.safetensors",
+    "bytes": 1389382176,
+    "sha256": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/SDXL-Turbo/unet/diffusion_pytorch_model.fp16.safetensors",
+    "url": "https://huggingface.co/stabilityai/sdxl-turbo/resolve/71153311d3dbb46851df1931d3ca6e939de83304/unet/diffusion_pytorch_model.fp16.safetensors",
+    "bytes": 5135149760,
+    "sha256": "48fa46161a745f48d4054df3fe13804ee255486bca893403b60373c188fd1bdb"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/java.tar.gz",
+    "url": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13.1_2.tar.gz",
+    "bytes": 199772678,
+    "sha256": "48067f2b7c958ed104a9d8a5749be7d25220b0a356b4d2d1bcfaab3e16ad0b14"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/mapsforge-core-0.25.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/mapsforge/mapsforge-core/0.25.0/mapsforge-core-0.25.0.jar",
+    "bytes": 76046,
+    "sha256": "72d7782b1d1ccb534060c8be3aee03c2c192f85f78c68e143c056e2b4cb7e383"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/mapsforge-map-0.25.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/mapsforge/mapsforge-map/0.25.0/mapsforge-map-0.25.0.jar",
+    "bytes": 387360,
+    "sha256": "a070a7beaa5e1b32424f4adc1604e74b7aa7949794cd22e6b8cf2bbc13180714"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/mapsforge-map-awt-0.25.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/mapsforge/mapsforge-map-awt/0.25.0/mapsforge-map-awt-0.25.0.jar",
+    "bytes": 44599,
+    "sha256": "43b2ebebab60ce846785ee1a29a50714b4c4cb2fdfe5941940d32775c6823100"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/mapsforge-map-reader-0.25.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/mapsforge/mapsforge-map-reader/0.25.0/mapsforge-map-reader-0.25.0.jar",
+    "bytes": 33960,
+    "sha256": "f821f519f07e0dcbe46fec01ca4d54ea20749b0b1fd0d806084f3ee017543dd9"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/mapsforge-themes-0.25.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/org/mapsforge/mapsforge-themes/0.25.0/mapsforge-themes-0.25.0.jar",
+    "bytes": 220052,
+    "sha256": "7385993826463765ec4bd35d00f41a8e55587f1424582dec60be72a8c84dcbba"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/svgSalamander-1.1.3.jar",
+    "url": "https://repo.maven.apache.org/maven2/guru/nidi/com/kitfox/svgSalamander/1.1.3/svgSalamander-1.1.3.jar",
+    "bytes": 301196,
+    "sha256": "ad12ea694ebec5b50b10322e72b7e2cfb6d1689f5ba0bcd58b08f02c1f50c765"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/Viewer/kxml2-2.3.0.jar",
+    "url": "https://repo.maven.apache.org/maven2/net/sf/kxml/kxml2/2.3.0/kxml2-2.3.0.jar",
+    "bytes": 43858,
+    "sha256": "f264dd9f79a1fde10ce5ecc53221eff24be4c9331c830b7d52f2f08a7b633de2"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/llama-b13171-bin-win-cpu-x64.zip",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-win-cpu-x64.zip",
+    "bytes": 25741203,
+    "sha256": "5d91f747a77f5418ba825ec7f6b7a51c31fdbada720a51ad6ba3c3982525fbef"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/llama-b13171-bin-ubuntu-x64.tar.gz",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13171/llama-b13171-bin-ubuntu-x64.tar.gz",
+    "bytes": 23947989,
+    "sha256": "9dfd06783e12d2d03db426fa77497f380acea847b8b3ce1c24b9d6b11b401e9b"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/VC_redist.x64.exe",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/abe25094-a33b-4d5d-8ada-f9e2e1bdd7a0/7ACA0477C32519E54D888102ECF02495C8C05F83D61858A73BF75958DDC29835/VC_redist.x64.exe",
+    "bytes": 18863152,
+    "sha256": "7aca0477c32519e54d888102ecf02495c8c05f83d61858a73bf75958ddc29835"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/accelerate-1.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/29/8e/d77aa769cf76472ede10e73e5c27ed22587ff12091fdd7408bc390f41af7/accelerate-1.16.0-py3-none-any.whl",
+    "bytes": 389390,
+    "sha256": "180885b6d7b05a19dc2dd6f722c5ce930f615e81e9e5f79d3ca910ddb9e6859e"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/annotated_doc-0.0.7-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/5e/b1/9530d6bee606979d54501adcc767d958a38929827f11a524b0d93429d2ad/annotated_doc-0.0.7-py3-none-any.whl",
+    "bytes": 5286,
+    "sha256": "6bc31bbbec6dfaaedc1676dbc11dbda96fe22a2b5c400e9ebad113fec44a9dc6"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/annotated_types-0.8.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/99/91/8acff4f5e50511b911bbccb72b8628a49c68ce14148cd9f6431094859a90/annotated_types-0.8.0-py3-none-any.whl",
+    "bytes": 13427,
+    "sha256": "f072f4d804ea359e4eaf198b1af7a8b0943881a87f31bb764f8bf219bb9419e0"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/anyio-4.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a9/16/7757fb84c819accc7d7e9af5291b261e4abb8627ee040f99e7d35ef2457a/anyio-4.16.0-py3-none-any.whl",
+    "bytes": 134521,
+    "sha256": "c66ae634e0b8228396b801741beb3294326d4b6102f7bba4041c0dfb58c29026"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/certifi-2026.11.20-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/6d/39/5eec3296860b94ac20bb8ed807725b88f6adfab3f343df592afd975f5f86/certifi-2026.11.20-py3-none-any.whl",
+    "bytes": 127913,
+    "sha256": "7422df25243767b9877031a2248cb14d09ddac9beee846f4cef3d5c9191d488f"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/charset_normalizer-3.5.3-cp312-cp312-macosx_10_13_universal2.whl",
+    "url": "https://files.pythonhosted.org/packages/c6/3b/df144a2ee54de30605fb046b80c5948dca47499383e5efecfbca3c46c2f7/charset_normalizer-3.5.3-cp312-cp312-macosx_10_13_universal2.whl",
+    "bytes": 388675,
+    "sha256": "92bf85ecec3ad6374ae50d870bd1deb34de12bc1158b5fd09036d4c435c6f58c"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/click-8.5.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/31/7d/164b7ffc8624fe9efb4221bf9af485d5c1e41b9ae118045d2b6dc5457d8b/click-8.5.1-py3-none-any.whl",
+    "bytes": 126163,
+    "sha256": "8bb5376d2006950386f8c6427613334a2acadc5f559cb80e638d00b4df957e37"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/cloudpickle-3.1.3-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a4/42/3b121b42b114919ffc6195a81c1c7065a465f62f46477fbdb87a07699e51/cloudpickle-3.1.3-py3-none-any.whl",
+    "bytes": 22399,
+    "sha256": "1654f4f18e416447210a63c5c25a135d65a292156aa5fa519dfa4baf7726dddb"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/ctranslate2-4.9.3-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/6c/66/1c927c041abf37779f44cfc2c5265e6be0c78750f2c3f414ebe9f6ec9998/ctranslate2-4.9.3-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 1669044,
+    "sha256": "a1ee870f3c55a3a4b6bb31863ca45c21367680ae3b9da58faffd7ade823901e5"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/diffusers-0.43.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/6f/11/c07b85f2de44a3b554531e8f6d227082faf4cbd2715b0d35fbe64ae202be/diffusers-0.43.0-py3-none-any.whl",
+    "bytes": 6518637,
+    "sha256": "8afb8ff1b09d693854de0412d8bdc94fc9e6e6e4efefb2386c616f64a4dc9ac6"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/filelock-4.6.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/27/2d/cbdad25dc8ade52160e1fae87031eec54e819efe1e8d2ea59e7c48428c22/filelock-4.6.1-py3-none-any.whl",
+    "bytes": 250431,
+    "sha256": "0f1ee9110f1af1516e3261b747b6b0e37329f441130399837c305e1d1344a091"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/fsspec-2026.9.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/6c/c0/a98505f18594f1bce828bb159cec0fcf9860562f1a2c85913409fc8f3d9e/fsspec-2026.9.0-py3-none-any.whl",
+    "bytes": 221738,
+    "sha256": "8dd6e646e99ea382bd85f97a45e6b526a442d79423a7dc673f1e2756d05fcb5f"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/h11-0.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/04/4b/29cac41a4d98d144bf5f6d33995617b185d14b22401f75ca86f384e87ff1/h11-0.16.0-py3-none-any.whl",
+    "bytes": 37515,
+    "sha256": "63cf8bbe7522de3bf65932fda1d9c2772064ffb3dae62d55932da54b31cb6c86"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/hf_xet-1.8.2-cp38-abi3-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/9a/81/e58d9a7790b05d6a8cbcc542780ebef1683595b67a7be077454693d609e8/hf_xet-1.8.2-cp38-abi3-macosx_11_0_arm64.whl",
+    "bytes": 3721200,
+    "sha256": "64917f32e5e92494afec745d5cdaddf0cd9a3dbb7939eeb1b223c5a5e108457e"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/httpcore2-2.18.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3a/99/f09b0debe5548a1c72bda118309d664b281d463670d7afc54094e21784ab/httpcore2-2.18.1-py3-none-any.whl",
+    "bytes": 87299,
+    "sha256": "7efa2a2bb6ee1c499859276252e65083b7ac434f9781a96c9a6d7178b9eec252"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/httpx2-2.18.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/ec/bc/be583006efe6a5bd50d64d3bbbea90d2bd42a5541868eda4d13359e17d18/httpx2-2.18.1-py3-none-any.whl",
+    "bytes": 99428,
+    "sha256": "72412b3d2491b60287ed0d261b197e3b1b884212a2054925cc486a8f3d878372"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/huggingface_hub-2.8.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/3f/46/7eaf352186f0255785a32016ea418f1f8a835b660a91c2cf14af70474ed5/huggingface_hub-2.8.0-py3-none-any.whl",
+    "bytes": 874943,
+    "sha256": "e70940e7dda7b2c49d5bfe521d380501322ba9b96c33745318ffd902793c5ad6"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/idna-3.22-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/30/a7/caf58945e4b58d65a2e1600a58874c054186ed409c4ea39de423a0862dcb/idna-3.22-py3-none-any.whl",
+    "bytes": 70668,
+    "sha256": "31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/importlib_metadata-10.2.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/7f/61/0c0fae37eb561d8fddb788cbae0f227051628d70d67498a8a116c1f547d7/importlib_metadata-10.2.0-py3-none-any.whl",
+    "bytes": 34109,
+    "sha256": "c7a4bf1c7479601f6b8e437cfc14f4f77028ba62a8f34ae95cd93d9774dfba51"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/jinja2-3.1.6-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/62/a1/3d680cbfd5f4b8f15abc1d571870c5fc3e594bb582bc3b64ea099db13e56/jinja2-3.1.6-py3-none-any.whl",
+    "bytes": 134899,
+    "sha256": "85ece4451f492d0c13c5dd7c13a64681a86afae63a5f347908daf103ce6d2f67"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/joblib-1.6.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/18/53/84099323c2ec4be98d935f63c033ac4151ee83836ca1050ede3b3aadf155/joblib-1.6.0-py3-none-any.whl",
+    "bytes": 306115,
+    "sha256": "3dbbf9f6e4b592a2357b854608e980fe6390d131d7a82f011a377ef2ebef7aba"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/kernels-0.19.3-cp310-abi3-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/28/7c/0dde179082c3e9ebb5b6fb12bdf2542686477859c0fb8614c40edbe97cd6/kernels-0.19.3-cp310-abi3-macosx_11_0_arm64.whl",
+    "bytes": 2283067,
+    "sha256": "8f2bcbc0bae608f8b768fbccf95c5ecdb083c13fc5146a83d3df6f2a08048b38"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/lazy_importer-0.1.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/0a/28/7ded071d0975dcc6d5d106ffbf7b3ca420f7caa3b8a235fa604b6e37032a/lazy_importer-0.1.0-py3-none-any.whl",
+    "bytes": 12580,
+    "sha256": "bd93fab7bef18e842eea02b839410954d37889140dc64ca4d9680aec6880c739"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/libzim-4.1.0-cp311-abi3-macosx_13_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/a6/8b/6defb7c0ba251174b3a62dfc44dd553ae4dfd7bf0bbb61c6b89f47f65848/libzim-4.1.0-cp311-abi3-macosx_13_0_arm64.whl",
+    "bytes": 3351098,
+    "sha256": "a381bdd4afd7db7524f631d91485e4687fd1498354e4ecf47f51c12750913bf6"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/markdown_it_py-4.4.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/18/9e/fe8e0e95757f448e97099819bdfcd0efeea28b85abb4944c13fa9165fe16/markdown_it_py-4.4.0-py3-none-any.whl",
+    "bytes": 100181,
+    "sha256": "54aabf22be5c222fb6267aa11bed4c616658c7cee1ba0dc9bd87a1e3258395ad"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/a2/f0/d6613774d86fbf6d145751d43c59875e47a6f9f17daee0aef173bd36d90e/markupsafe-3.0.4-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 12050,
+    "sha256": "0930db9bdc62d22944e10b066448bb65dc9abe9112880c7cab8da54db4284d5f"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/mdurl-0.1.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/b3/38/89ba8ad64ae25be8de66a6d463314cf1eb366222074cfda9ee839c56a4b4/mdurl-0.1.2-py3-none-any.whl",
+    "bytes": 9979,
+    "sha256": "84008a41e51615a49fc9966191ff91509e3c40b939176e643fd50a5c2196b8f8"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/mock-5.2.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/bd/d9/617e6af809bf3a1d468e0d58c3997b1dc219a9a9202e650d30c2fc85d481/mock-5.2.0-py3-none-any.whl",
+    "bytes": 31617,
+    "sha256": "7ba87f72ca0e915175596069dbbcc7c75af7b5e9b9bc107ad6349ede0819982f"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/mpmath-1.3.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/43/e3/7d92a15f894aa0c9c4b49b8ee9ac9850d6e63b03c9c32c0367a13ae62209/mpmath-1.3.0-py3-none-any.whl",
+    "bytes": 536198,
+    "sha256": "a0b2b9fe80bbcd81a6647ff13108738cfb482d481d826cc0e02f5b35e5c88d2c"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/networkx-3.7-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/7e/cd/fe58041e9011f307c490e3e17dd48cc516448f7c698a3f2d9d9d65d7e6a8/networkx-3.7-py3-none-any.whl",
+    "bytes": 2142205,
+    "sha256": "e3fd2c13a7814cee3746340d8d7f8598a67f16a58bf47fb7f8793fab6efca1b0"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/8a/92/6de34324a266b73c04ba977db5864b9016500076b26f09078a565f527d34/numpy-2.5.5-cp312-cp312-macosx_14_0_arm64.whl",
+    "bytes": 5513680,
+    "sha256": "a3856a97e48ed8371c680fb04120b99fbcc29f2076ebe6dc3deb34f77947c5ca"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/packaging-26.4-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/ba/7b/5504f91c9c2733f693d7759e50ede5d27119d4da7e5836c46d3b5ff81d56/packaging-26.4-py3-none-any.whl",
+    "bytes": 140049,
+    "sha256": "81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/39/4b/f2ed53d83aa44ac19599ac0a54897f867fafb95f406980d1e24083f8cbe3/pillow-13.0.0-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 4852329,
+    "sha256": "fc481f742ccda20e9ed760b8f978dff50f2a4e9bc253ac167fb0a05b0783ef52"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pip-26.3.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/81/58/267b69da183283de67d6f1567dca30b7725f556a5a96451a096e426097e4/pip-26.3.1-py3-none-any.whl",
+    "bytes": 1951159,
+    "sha256": "5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl",
+    "url": "https://files.pythonhosted.org/packages/53/e5/f82eb3a0ea14f7894eaa586320f3b62765365c2b49de1669836f2bc1f697/protobuf-7.37.0-cp310-abi3-macosx_10_9_universal2.whl",
+    "bytes": 486514,
+    "sha256": "707d3e47a92fa0756dba406fef964afd19b43983dbeb95fda408c9915b78cd18"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/80/c4/f5af4c1ca8c1eeb2e92ccca14ce8effdeec651d5ab6053c589b074eda6e1/psutil-7.2.2-cp36-abi3-macosx_11_0_arm64.whl",
+    "bytes": 129859,
+    "sha256": "1a7b04c10f32cc88ab39cbf606e117fd74721c831c98a27dc04578deb0c16979"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pydantic-2.14.4-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/8a/8c/824a686c4ba815ddb0722f9e66272088bccd4e1ae1d2f7015375e4a4fc7f/pydantic-2.14.4-py3-none-any.whl",
+    "bytes": 494865,
+    "sha256": "653a2ad9f6d8858529c77c72717d0ea991d6c6837fe683246b2f4b2bbfc3fadc"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pydantic_core-2.50.5-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/9f/6f/4e172894c2a4ca3bacd6c5f823ea5576df25eafe7593ffeb3576895b92aa/pydantic_core-2.50.5-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 2111013,
+    "sha256": "a9bcf23628860d5a90cacdc188ee3b7d0547a38eb985214f03e7002a6ca0e558"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pygments-2.21.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/71/46/17f022dd3e953bf20a04a028a21ec746d942f8d2af30fa0f124fa0e6a684/pygments-2.21.0-py3-none-any.whl",
+    "bytes": 1250147,
+    "sha256": "2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/b1/7a/7f92e1d4288a0b20e2657a2438b3d1df8a07bc3c65dc16eed469a0e7bf7e/pyyaml-6.0.5-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 180072,
+    "sha256": "33484b3c959ab405a3b120f664b0d8eb6aeae302b4e3fe3eab0e558d9eac7b5c"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/regex-2026.12.10-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/2d/04/542ed33caa08465c47fba4134c07712098d5e9e6948e0694809881ba2c96/regex-2026.12.10-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 300520,
+    "sha256": "a1a22e5105fe789e4046465a19eabbc1e78b6ee1a8ee9bf9fd92bbd59ab85ef9"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/requests-2.34.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a0/f4/c67b0b3f1b9245e8d266f0f112c500d50e5b4e83cb6f3b71b6528104182a/requests-2.34.2-py3-none-any.whl",
+    "bytes": 73075,
+    "sha256": "2a0d60c172f83ac6ab31e4554906c0f3b3588d37b5cb939b1c061f4907e278e0"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/rich-15.0.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/82/3b/64d4899d73f91ba49a8c18a8ff3f0ea8f1c1d75481760df8c68ef5235bf5/rich-15.0.0-py3-none-any.whl",
+    "bytes": 310654,
+    "sha256": "33bd4ef74232fb73fe9279a257718407f169c09b78a87ad3d296f548e27de0bb"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/sacremoses-0.2.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/f6/b7/c00aa54e29f8d79ba8ec22e7c48a1f02fa1b7c55bd1e4429edf7c6ecb231/sacremoses-0.2.0-py3-none-any.whl",
+    "bytes": 867756,
+    "sha256": "d413d118486b3a449f829566b3759a4b33bbc56b12496369316b52708585f594"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/f5/b1/fa7c600e7dceae12e9606c7578cbc9ff1e1ed55844883ee5c92205e86226/safetensors-0.8.0-cp310-abi3-macosx_11_0_arm64.whl",
+    "bytes": 484562,
+    "sha256": "c80201d22cbf405b80647a60ada77bba06c8fba2da2743ba1e89cdcc39a81f25"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/sentencepiece-0.2.3-cp312-cp312-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/f8/a9/8dbb891f51a80f1f47afa3d5336b165e269c4fa87f47b7fba6fc34a4a6a0/sentencepiece-0.2.3-cp312-cp312-macosx_11_0_arm64.whl",
+    "bytes": 1426879,
+    "sha256": "9b39b16b889c9d3be4f00f1a0a4283ee81ad8af745d48023e5ab18c724019c08"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/setuptools-84.2.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/ef/55/6dc6d6bb953bdfc52519a0059592c52b6e3b8ad51cf8256dffceb55b0610/setuptools-84.2.1-py3-none-any.whl",
+    "bytes": 876263,
+    "sha256": "ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/shellingham-1.5.4-py2.py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/e0/f9/0595336914c5619e5f28a1fb793285925a8cd4b432c9da0a987836c7f822/shellingham-1.5.4-py2.py3-none-any.whl",
+    "bytes": 9755,
+    "sha256": "7ecfff8f2fd72616f7481040475a65b2bf8af90a56c89140852d1120324e8686"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/subword_nmt-0.3.8-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/1b/9a/488ecac22d78eb429928b9ee4f6b6c692e116ca4bd43ef42a475698def32/subword_nmt-0.3.8-py3-none-any.whl",
+    "bytes": 27271,
+    "sha256": "d22526b557752f35ac15e8ea384ea7773e50a51d966b8752d023d16cb87eac36"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/sympy-1.14.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a2/09/77d55d46fd61b4a135c444fc97158ef34a095e5681d0a6c10b75bf356191/sympy-1.14.0-py3-none-any.whl",
+    "bytes": 6299353,
+    "sha256": "e091cc3e99d2141a0ba2847328f5479b05d94a6635cb96148ccb3f34671bd8f5"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/tokenizers-0.23.3-cp310-abi3-macosx_11_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/b2/72/01e49f032bb346e5aaf06c10c74fe8aeec847173adbadd66eb7c53054bf2/tokenizers-0.23.3-cp310-abi3-macosx_11_0_arm64.whl",
+    "bytes": 3101381,
+    "sha256": "68649e97d5b43c44c031d8d848874a6eecae8f8fe40ea989aa777a5a83aca716"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/tomlkit-0.15.3-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/c3/49/6b0a22e69c844c0b18cb66c206bdd791693d0cf845badc5f84e6448f2192/tomlkit-0.15.3-py3-none-any.whl",
+    "bytes": 55467,
+    "sha256": "a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/torch-2.16.0-cp312-cp312-macosx_14_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/49/6e/76d72087c67ba996c31e90b29ddeed563a29e9b334c4eccaeed9e3ccd227/torch-2.16.0-cp312-cp312-macosx_14_0_arm64.whl",
+    "bytes": 125016191,
+    "sha256": "c37a42e09e3cf742c4c17f7dd55bee2165025c4bc57162112e200f9dfa3f5af2"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/torchvision-0.29.2-py3-none-macosx_14_0_arm64.whl",
+    "url": "https://files.pythonhosted.org/packages/60/ec/ce97c46e5322b588b95be388f2c21878d014ca20838478e7aab59edd128a/torchvision-0.29.2-py3-none-macosx_14_0_arm64.whl",
+    "bytes": 1823414,
+    "sha256": "d412494ff011f24c884a3cffd33eba1cb45a0299d4e26c1e175113f9d3b3ebc7"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/tqdm-4.70.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/62/3b/1be88874b4a3ba59026e1eb28bf3a1e9b56641162e86cbfd38baeb3282d9/tqdm-4.70.2-py3-none-any.whl",
+    "bytes": 80326,
+    "sha256": "5420da0446299e28e4ffacbf567e78f76c304202c830ce2d8333284137ec592e"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/transformers-5.25.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/dd/e3/4dcdf5799f37a81fc147cf12ff520321132abb4aa7b682d75151fcbe6e47/transformers-5.25.0-py3-none-any.whl",
+    "bytes": 13761841,
+    "sha256": "8ca7a96cc329e5a053c9e770711e73d7bd9d77240ff62049fca6d253965cda52"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/truststore-0.10.5-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/51/e9/3a7820be2bb0fe53b6bc9c3be26d3d1158004e4c3ab953aa6840b955b1e9/truststore-0.10.5-py3-none-any.whl",
+    "bytes": 19017,
+    "sha256": "9aaaedaefaf06d8b206278cf8b5012bc897f485a874503501e12d776df78951c"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/typer-0.29.4-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/a9/07/02fb328b19ad9994ab8cbfa34b99d8e3620c545bdafe6176a123bdc3998b/typer-0.29.4-py3-none-any.whl",
+    "bytes": 123960,
+    "sha256": "263ada9e3ccb6a12d5d40daaf0d1e7410d8fc34d1db6866fe75b3aecccb5e2de"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/typing_extensions-4.16.0-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/49/d3/b8441a820a491ddfc024b0b0cf0393375b75ea13866d9c66727e54c2fc80/typing_extensions-4.16.0-py3-none-any.whl",
+    "bytes": 45571,
+    "sha256": "481caa481374e813c1b176ada14e97f1f67a4539ce9cfeb3f350d78d6370c2e8"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/typing_inspection-0.4.5-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/de/0c/ea2544850a7c135e15033a5c7a8e7211136184b7ae63e2239d557c2b3019/typing_inspection-0.4.5-py3-none-any.whl",
+    "bytes": 14874,
+    "sha256": "bc210535442b39e1bf2805e0c7a17dfd6a4ace760c84c7f7d16245d23a6b1c39"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/urllib3-2.8.1-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/2a/6c/4df62db7d535c9b55abf7dfc92f86f15234eb82f7f45ce9ffc2be9f70743/urllib3-2.8.1-py3-none-any.whl",
+    "bytes": 137362,
+    "sha256": "12e17a1ecf5a4b92c85b50e43c624b039033bf0ffadb98f77cd8e53fa57b0435"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Recovery/Wheels/zipp-4.1.2-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/b8/44/7bd2007260da11cccca29ba2d4c345f1287aa663db38ee7cefeabf6386a5/zipp-4.1.2-py3-none-any.whl",
+    "bytes": 10581,
+    "sha256": "b30cb6cd253122169c47de245ca24a86bac2a5d3802ba15bf7ba6414eb9e144d"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/Speech/ggml-base.bin",
+    "url": "https://huggingface.co/ggerganov/whisper.cpp/resolve/main/ggml-base.bin",
+    "bytes": 147951465,
+    "sha256": "60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/Speech/whisper.cpp-1.9.6.tar.gz",
+    "url": "https://codeload.github.com/ggml-org/whisper.cpp/tar.gz/refs/tags/v1.9.6",
+    "bytes": 10064959,
+    "sha256": "7ab15dc88022d2425ad94dcffd8abbf1b6d7018089b4e48d6b40780738e0b445"
+  },
+  {
+    "pack": "extras",
+    "path": "Tools/Speech/whisper-cli",
+    "url": "https://github.com/pabloiocom/1tb-of-humanity/releases/download/v0.2.0/whisper-cli",
+    "bytes": 2539512,
+    "sha256": "4f0b4e22b356fffa1250a84625d94589027589eff23259158ded4afb45c00bec"
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/germany.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/germany.map",
+    "bytes": 3227836732,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/spain.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/spain.map",
+    "bytes": 1207731647,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/austria.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/austria.map",
+    "bytes": 554110376,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/portugal.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/portugal.map",
+    "bytes": 382705505,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/switzerland.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/switzerland.map",
+    "bytes": 334266727,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/france.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/france.map",
+    "bytes": 3499658275,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Maps/italy.map",
+    "url": "https://download.mapsforge.org/maps/v5/europe/italy.map",
+    "bytes": 1681270135,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Books/txt-files.tar.zip",
+    "url": "https://www.gutenberg.org/cache/epub/feeds/txt-files.tar.zip",
+    "bytes": 11333943015,
+    "sha256": null
+  },
+  {
+    "pack": "extras",
+    "path": "Extras/Books/pg_catalog.csv",
+    "url": "https://www.gutenberg.org/cache/epub/feeds/pg_catalog.csv",
+    "bytes": 21290329,
+    "sha256": null
   }
 ]

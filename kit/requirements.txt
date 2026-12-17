@@ -1,0 +1,12 @@
+transformers
+torch
+torchvision
+pillow
+diffusers
+accelerate
+sentencepiece
+ctranslate2
+protobuf
+libzim
+sacremoses
+subword-nmt
