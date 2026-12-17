@@ -1,0 +1,36 @@
+Start here on an Apple Silicon Mac with native Python 3.11 or newer.
+
+1. Open Light chat.command. Terminal opens. Wait for > and ask a short
+   question. Press Return. Type /exit to finish. Save useful replies yourself.
+2. If you have Better chat.command and 16 GB of memory, try it for writing
+   and code. Use one model at a time. A hard drive may take minutes to load.
+3. For manuals or Wikipedia, open the Kiwix disk image in Tools. Copy Kiwix
+   to Applications. Use it to open a .zim file in Code or Wikipedia. The
+   articles are snapshots. Links to other sites can require internet.
+4. Ask Wikipedia.command searches a saved English edition. Try this line
+   including the vertical bar, then press Return.
+
+   Paris | Paris is the capital of which country?
+
+   Read the passages. Type a result number to read the article or S for a
+   small-model answer. A uses the optional 9B model. Press Return to search
+   again, then Return on an empty question to quit. Check each claim against
+   the source. Search can miss the right passage. Ordinary chat does not
+   consult Wikipedia. AI can confidently give a wrong answer.
+
+Only installed packs have shortcuts. For errors, first try Light chat.
+If Python or libzim fails, read your .zim files directly with Kiwix.
+Security warning? Stop and check the source. Never disable Mac protections.
+If a disk prompts you to format or initialize, cancel. Back up your library.
+For integrity checks, open Terminal in this folder and run
+  shasum -a 256 -c SHA256SUMS
+This reads every downloaded file and may take hours. To repair, move a
+failed file aside and rerun the original builder online. Keep the same
+destination and pack choices. Do not remove the hidden .humanity marker.
+
+Archive packs store files for later. They need additional software and
+appropriate hardware. Consult the saved model cards and licenses. Check
+library.json for exact sources and digests. The MIT license here covers the
+builder's own code. Each download retains its own terms.
+
+Quit the readers and close Terminal sessions before ejecting in Finder.

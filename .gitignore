@@ -1,0 +1,8 @@
+.test/
+.DS_Store
+__pycache__/
+*.part
+Humanity/
+*.gguf
+*.zim
+*.safetensors
