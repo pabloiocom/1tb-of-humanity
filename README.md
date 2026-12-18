@@ -1,4 +1,4 @@
-# 1TB of Humanity
+# 1TB Drive  -  Local Intelligence 
 
 **Turn a spare drive into a portable offline library.** Ask a local AI a question, check its answer against Wikipedia, or look up a Python function with Wi-Fi off.
 
