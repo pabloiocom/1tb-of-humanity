@@ -1,8 +1,8 @@
-# 1TB Local Intelligence 
+# Local AI
 
 **Turn a spare drive into a portable offline library.** Ask a local AI a question, check its answer against Wikipedia, or look up a Python function with Wi-Fi off.
 
-[**Download the Mac builder**](https://github.com/pabloiocom/1tb-of-humanity/releases/download/v0.2.0/1tb-of-humanity-mac.zip) · [Release and checksums](https://github.com/pabloiocom/1tb-of-humanity/releases/tag/v0.2.0)
+[**Download the Mac builder**](https://github.com/pabloiocom/local-ai/releases/download/v0.2.0/1tb-of-humanity-mac.zip) · [Release and checksums](https://github.com/pabloiocom/local-ai/releases/tag/v0.2.0)
 
 ## Choose your edition
 
